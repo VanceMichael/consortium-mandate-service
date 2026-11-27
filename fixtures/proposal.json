@@ -1,0 +1,78 @@
+[
+  {
+    "lot": "lot-lake",
+    "proposal": "PK-1",
+    "item": "common-supply",
+    "version": 1,
+    "owner": "lead",
+    "binds": [],
+    "amountCents": 0,
+    "privateClass": "members"
+  },
+  {
+    "lot": "lot-lake",
+    "proposal": "PK-1",
+    "item": "a-price",
+    "version": 1,
+    "owner": "company-a",
+    "binds": [
+      "common-supply:1"
+    ],
+    "amountCents": 100000,
+    "privateClass": "review"
+  },
+  {
+    "lot": "lot-lake",
+    "proposal": "PK-1",
+    "item": "b-price",
+    "version": 1,
+    "owner": "company-b",
+    "binds": [
+      "common-supply:1"
+    ],
+    "amountCents": 70000,
+    "privateClass": "review"
+  },
+  {
+    "lot": "lot-lake",
+    "proposal": "PK-1",
+    "item": "c-attachment",
+    "version": 1,
+    "owner": "company-c",
+    "binds": [],
+    "amountCents": 0,
+    "privateClass": "issuer-only"
+  },
+  {
+    "lot": "lot-lake",
+    "proposal": "PK-1",
+    "item": "common-supply",
+    "version": 2,
+    "owner": "lead",
+    "binds": [],
+    "amountCents": 0,
+    "privateClass": "members"
+  },
+  {
+    "lot": "lot-lake",
+    "proposal": "PK-1",
+    "item": "a-price",
+    "version": 2,
+    "owner": "company-a",
+    "binds": [
+      "common-supply:2"
+    ],
+    "amountCents": 105000,
+    "privateClass": "review"
+  },
+  {
+    "lot": "lot-lake",
+    "proposal": "PK-1",
+    "item": "c-attachment",
+    "version": 2,
+    "owner": "company-c",
+    "binds": [],
+    "amountCents": 0,
+    "privateClass": "review"
+  }
+]

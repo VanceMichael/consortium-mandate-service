@@ -1,0 +1,13 @@
+[
+  {
+    "lot": "lot-lake",
+    "proposer": "company-a",
+    "requiredMembers": [
+      "company-a",
+      "company-b",
+      "company-c"
+    ],
+    "starts": "2027-03-03T09:00:00Z",
+    "receiptUntil": "2027-03-12T12:01:00Z"
+  }
+]

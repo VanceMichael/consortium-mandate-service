@@ -1,0 +1,26 @@
+[
+  {
+    "issuer": "city-id",
+    "subjectIssuer": "enterprise",
+    "nativeOrg": "ORG-6",
+    "org": "company-a",
+    "enabledFrom": "2027-03-01T00:00:00Z",
+    "enabledUntil": null
+  },
+  {
+    "issuer": "trade-id",
+    "subjectIssuer": "enterprise",
+    "nativeOrg": "ORG-6",
+    "org": "company-b",
+    "enabledFrom": "2027-03-01T00:00:00Z",
+    "enabledUntil": null
+  },
+  {
+    "issuer": "trade-id",
+    "subjectIssuer": "enterprise",
+    "nativeOrg": "ORG-7",
+    "org": "company-c",
+    "enabledFrom": "2027-03-01T00:00:00Z",
+    "enabledUntil": null
+  }
+]

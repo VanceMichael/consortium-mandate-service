@@ -1,0 +1,61 @@
+[
+  {
+    "mandate": "M1",
+    "organization": "company-a",
+    "person": "person-a",
+    "issuedBy": "legal-a",
+    "allows": [
+      "prepare",
+      "sign",
+      "dispatch"
+    ],
+    "packages": [
+      "lot-lake"
+    ],
+    "activeFrom": "2027-03-03T00:00:00Z",
+    "activeUntil": null
+  },
+  {
+    "mandate": "M2",
+    "organization": "company-b",
+    "person": "person-b",
+    "issuedBy": "legal-b",
+    "allows": [
+      "upload"
+    ],
+    "packages": [
+      "lot-lake"
+    ],
+    "activeFrom": "2027-03-03T00:00:00Z",
+    "activeUntil": null
+  },
+  {
+    "mandate": "M3",
+    "organization": "company-b",
+    "person": "person-c",
+    "issuedBy": "legal-b",
+    "allows": [
+      "sign"
+    ],
+    "packages": [
+      "lot-lake"
+    ],
+    "activeFrom": "2027-03-03T00:00:00Z",
+    "activeUntil": "2027-03-12T12:00:00Z"
+  },
+  {
+    "mandate": "M4",
+    "organization": "company-c",
+    "person": "person-d",
+    "issuedBy": "legal-c",
+    "allows": [
+      "sign",
+      "withdraw"
+    ],
+    "packages": [
+      "lot-lake"
+    ],
+    "activeFrom": "2027-03-03T00:00:00Z",
+    "activeUntil": null
+  }
+]

@@ -1,0 +1,122 @@
+{
+  "feeds": {
+    "issuer-status": [
+      {
+        "credential": "CR-1",
+        "issuer": "city-id",
+        "nativeOrg": "ORG-6",
+        "person": "person-a",
+        "validityAt": "2027-03-04T09:00:00Z",
+        "status": "valid"
+      },
+      {
+        "credential": "CR-2",
+        "issuer": "trade-id",
+        "nativeOrg": "ORG-6",
+        "person": "person-c",
+        "validityAt": "2027-03-04T09:00:00Z",
+        "status": "valid"
+      },
+      {
+        "credential": "CR-2",
+        "issuer": "trade-id",
+        "nativeOrg": "ORG-6",
+        "person": "person-c",
+        "validityAt": "2027-03-12T12:00:00Z",
+        "status": "revoked"
+      },
+      {
+        "credential": "CR-4",
+        "issuer": "trade-id",
+        "nativeOrg": "ORG-7",
+        "person": "person-d",
+        "validityAt": "2027-03-04T09:00:00Z",
+        "status": "valid"
+      }
+    ],
+    "intake": [
+      {
+        "receipt": "R-2",
+        "dispatch": "D-2",
+        "proposal": "PK-1",
+        "acceptedAt": null,
+        "reportedAt": "2027-03-12T11:59:55Z",
+        "state": "pending"
+      },
+      {
+        "receipt": "R-1",
+        "dispatch": "D-1",
+        "proposal": "PK-1",
+        "acceptedAt": "2027-03-12T11:59:18Z",
+        "reportedAt": "2027-03-12T12:00:15Z",
+        "state": "received"
+      },
+      {
+        "receipt": "R-3",
+        "dispatch": "D-3",
+        "proposal": "PK-1",
+        "acceptedAt": "2027-03-12T12:00:02Z",
+        "reportedAt": "2027-03-12T12:00:17Z",
+        "state": "received"
+      }
+    ]
+  },
+  "exchanges": [
+    {
+      "source": "intake",
+      "op": "receive",
+      "ref": "D-1",
+      "replies": [
+        {
+          "http": 202,
+          "body": {
+            "state": "pending"
+          }
+        },
+        {
+          "http": 200,
+          "body": {
+            "state": "received",
+            "receipt": "R-1",
+            "acceptedAt": "2027-03-12T11:59:18Z"
+          }
+        }
+      ]
+    },
+    {
+      "source": "intake",
+      "op": "query",
+      "ref": "D-2",
+      "replies": [
+        {
+          "http": 200,
+          "body": {
+            "state": "pending"
+          }
+        },
+        {
+          "http": 200,
+          "body": {
+            "state": "unconfirmed",
+            "reason": "未确认外部接收时刻"
+          }
+        }
+      ]
+    },
+    {
+      "source": "issuer",
+      "op": "query",
+      "ref": "CR-2",
+      "replies": [
+        {
+          "http": 200,
+          "body": {
+            "revokedAt": "2027-03-12T12:00:00Z",
+            "nativeOrg": "ORG-6",
+            "issuer": "trade-id"
+          }
+        }
+      ]
+    }
+  ]
+}
