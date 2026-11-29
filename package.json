@@ -8,6 +8,7 @@
   },
   "scripts": {
     "start": "node src/partner.mjs",
+    "start:office": "node src/office/server.mjs",
     "test": "node --test test/*.test.mjs"
   }
 }

@@ -1,7 +1,8 @@
+node_modules/
+data/
 .env
 *.key
 *.pem
-node_modules/
 .venv/
 venv/
 dist/
